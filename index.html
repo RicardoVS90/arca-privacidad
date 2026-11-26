@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad — Arca de Juegos Bíblicos</title>
+<title>Política de privacidad — Arca de Juegos Bíblicos · Privacy Policy · Política de Privacidade</title>
 <style>
   :root { --tinta: #1D3557; --primario: #2F86C9; --fondo: #F3FAFF; }
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--tinta); background: var(--fondo); line-height: 1.6; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  nav a { background: #fff; border-radius: 999px; padding: 6px 14px; text-decoration: none; font-weight: 700; box-shadow: 0 2px 6px rgba(29,53,87,.1); }
+  section + section { margin-top: 56px; border-top: 2px dashed #C9DDEE; padding-top: 24px; }
   h1 { color: var(--primario); line-height: 1.2; margin-bottom: 4px; }
   h2 { margin-top: 28px; font-size: 1.2rem; }
   .fecha { opacity: .75; margin-top: 0; }
@@ -17,44 +20,50 @@
 </head>
 <body>
 <main>
+  <nav><a href="#es">Español</a><a href="#en">English</a><a href="#pt">Português</a></nav>
+
+  <!-- ===================== ESPAÑOL ===================== -->
+  <section id="es" lang="es">
   <h1>Política de privacidad de Arca de Juegos Bíblicos</h1>
-  <p class="fecha">Última actualización: 16 de noviembre de 2026</p>
+  <p class="fecha">Última actualización: 26 de noviembre de 2026</p>
 
   <div class="caja">
     <p><b>En resumen:</b> los juegos funcionan sin internet y sin guardar datos fuera del teléfono. Solo si el usuario
-    entra a <b>"Jugar en línea"</b> se guarda un perfil de juego anónimo: un alias armado con palabras de una lista,
-    un avatar prediseñado, el club y los puntos. No se pide nombre real, correo, teléfono, fotos ni ubicación.
-    No hay publicidad, ni compras, ni chat.</p>
+    entra a <b>"Jugar en línea"</b> se guarda un perfil de juego anónimo: un alias (un nombre de jugador que se escribe con
+    el teclado propio de la app y pasa por un filtro), un avatar prediseñado, el club y los puntos. No se pide nombre real,
+    correo, teléfono, fotos ni ubicación. No hay publicidad, ni compras, ni chat.</p>
   </div>
 
   <h2>1. Quiénes somos</h2>
-  <p>Arca de Juegos Bíblicos es una aplicación gratuita de juegos educativos bíblicos, desarrollada por
-  Rickelisoft (Lambaré, Paraguay). Contacto: <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a>.</p>
+  <p>Arca de Juegos Bíblicos es una aplicación gratuita de juegos educativos bíblicos, en español, inglés y portugués,
+  desarrollada por Rickelisoft (Lambaré, Paraguay). Contacto: <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a>.</p>
 
   <h2>2. Juegos sin conexión</h2>
-  <p>En los juegos normales, la aplicación guarda solo en el propio dispositivo el club elegido, si el personaje es
-  niño o niña, las estrellas obtenidas y los ajustes de sonido y voz. Esa información no se envía a nadie y se borra
-  al desinstalar la aplicación.</p>
+  <p>En los juegos normales, la aplicación guarda solo en el propio dispositivo: el idioma, el club elegido, si el personaje
+  es niño o niña, las estrellas obtenidas, las tarjetas del álbum, la racha del Desafío de hoy y los ajustes (apariencia,
+  colores, música, sonido y voz). Esa información no se envía a nadie y se borra al desinstalar la aplicación.</p>
 
   <h2>3. "Jugar en línea" (opcional)</h2>
   <p>Para los duelos, desafíos entre amigos y el ranking semanal, la aplicación usa los servicios de
   <b>Google Firebase</b> (Firebase Authentication y Cloud Firestore). Al entrar por primera vez se crea una
   <b>cuenta anónima</b>: un identificador interno al azar, sin correo ni contraseña. Se guarda:</p>
   <ul>
-    <li>el <b>alias de juego</b>, que no se escribe: se arma eligiendo palabras de una lista (por ejemplo, "León Valiente R"),
-      para que no pueda contener datos personales ni palabras inapropiadas;</li>
+    <li>el <b>alias de juego</b>: un nombre de jugador de 3 a 12 caracteres (letras, números o espacios) que se escribe con el
+      teclado propio de la app. Un filtro bloquea palabras inapropiadas en español, portugués e inglés, y la app recomienda
+      no usar el nombre real ni la edad;</li>
     <li>el <b>avatar</b>, elegido entre dibujos prediseñados (no se suben fotos);</li>
     <li>el <b>club</b> (Aventureros, Conquistadores o ninguno);</li>
     <li>los <b>puntos</b> del ranking semanal y los resultados de desafíos y duelos;</li>
     <li>la <b>lista de amigos</b> y las solicitudes de amistad entre alias;</li>
-    <li>las <b>respuestas elegidas</b> en los desafíos entre amigos, para poder ver el detalle de cada partida;</li>
+    <li>las <b>preguntas y respuestas elegidas</b> en los desafíos y duelos, para poder ver el detalle de cada partida;</li>
     <li>los <b>reportes de alias inapropiados</b> que un jugador envía (qué alias reportó y dónde), para revisarlos.</li>
   </ul>
-  <p>El alias también puede escribirse con un teclado propio de la app (de 3 a 5 letras y un número opcional). Un filtro
-  bloquea palabras inapropiadas y se recomienda no usar el nombre real ni la edad.</p>
   <p>Otros jugadores pueden ver el alias, el avatar y los puntos en el ranking, en los duelos y en la lista de amigos.
   No existe chat ni forma de enviar mensajes, fotos o textos libres. Los datos viajan cifrados y se usan solo para
   que funcionen estos juegos; no se venden ni se comparten con terceros, y no se usan para publicidad.</p>
+  <p><b>Código QR de los duelos:</b> para entrar a un duelo se puede escanear un código QR. En Android se usa el lector de
+  Google, sin que la app tenga permiso de cámara. En la versión web, el navegador pide permiso para usar la cámara solo
+  mientras se lee el código; la imagen no se guarda ni se envía.</p>
 
   <h2 id="borrar-cuenta">4. Cómo borrar tu cuenta de Arca de Juegos Bíblicos</h2>
   <p>La cuenta en línea de <b>Arca de Juegos Bíblicos</b> (desarrollada por <b>Rickelisoft</b>) se puede borrar de dos formas:</p>
@@ -62,33 +71,200 @@
     <li><b>Desde la app:</b> abrí <b>Jugar en línea</b>, tocá tu perfil (arriba, con tu avatar y alias), bajá hasta el final
       y tocá <b>"Borrar mi perfil en línea"</b>. Tocá otra vez para confirmar. Se borra al instante.</li>
     <li><b>Por correo:</b> escribí a <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a> con el asunto
-      "Borrar cuenta" e indicá tu alias de juego (por ejemplo, "León Valiente R"). La cuenta se borra dentro de los
-      30 días siguientes y te respondemos para confirmarlo.</li>
+      "Borrar cuenta" e indicá tu alias de juego. La cuenta se borra dentro de los 30 días siguientes y te respondemos
+      para confirmarlo.</li>
   </ol>
   <p><b>Qué se borra:</b> el perfil (alias, avatar y club), la reserva del alias, la lista de amigos y las solicitudes de
   amistad. En el ranking de la semana en curso, el alias se reemplaza por "Jugador".</p>
   <p><b>Qué se conserva y por cuánto tiempo:</b> los resultados de desafíos y duelos ya jugados pueden seguir mostrando el
   alias a los otros participantes. Si querés que también se borren, pedilo por correo y se eliminan dentro de los
   30 días. Los rankings de semanas pasadas se conservan como historial, sin ningún dato personal.
-  Los datos guardados solo en el teléfono (estrellas, club, ajustes) se borran al desinstalar la app.</p>
+  Los datos guardados solo en el teléfono (estrellas, álbum, club, ajustes) se borran al desinstalar la app.</p>
 
   <h2>5. Lectura en voz alta</h2>
   <p>Para leer en voz alta, la aplicación usa el motor de voz del propio dispositivo. No graba audio ni usa el micrófono.</p>
 
-  <h2>6. Publicidad, compras y análisis</h2>
+  <h2>6. Señales de edad de Google Play</h2>
+  <p>En los lugares donde la ley exige que las tiendas de aplicaciones informen la franja de edad del usuario (por ejemplo,
+  California, en Estados Unidos, y Brasil), la app de Android le pide a Google Play esa señal de edad al abrirse, como
+  indica la ley. La app es igual para todas las edades: la respuesta no cambia nada del juego, no se guarda y no se envía
+  a ningún servidor.</p>
+
+  <h2>7. Publicidad, compras y análisis</h2>
   <p>La aplicación no muestra anuncios, no tiene compras y no incluye herramientas de análisis o seguimiento.</p>
 
-  <h2>7. Niños</h2>
+  <h2>8. Niños</h2>
   <p>La aplicación está pensada para todas las edades, incluidos niños, y cumple con la política de Familias de
-  Google Play. La parte en línea está diseñada para no recopilar información personal de menores: el alias se arma
-  con palabras de una lista, los avatares son prediseñados y no hay chat. Los padres o tutores pueden pedir la
-  eliminación de los datos en línea en cualquier momento por correo.</p>
+  Google Play. La parte en línea está diseñada para no recopilar información personal de menores: el alias pasa por un
+  filtro de palabras, los avatares son prediseñados y no hay chat. Los padres o tutores pueden pedir la eliminación de
+  los datos en línea en cualquier momento por correo.</p>
 
-  <h2>8. Cambios en esta política</h2>
+  <h2>9. Cambios en esta política</h2>
   <p>Si esta política cambia, se publicará aquí la nueva versión con su fecha de actualización.</p>
 
-  <h2>9. Contacto</h2>
+  <h2>10. Contacto</h2>
   <p><a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a></p>
+  </section>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section id="en" lang="en">
+  <h1>Bible Games Ark (Arca de Juegos Bíblicos) — Privacy Policy</h1>
+  <p class="fecha">Last updated: November 26, 2026</p>
+
+  <div class="caja">
+    <p><b>In short:</b> the games work without internet and without storing data outside the phone. Only if the user
+    goes into <b>"Play online"</b> is an anonymous game profile stored: a player name (typed with the app’s own keyboard and
+    checked by a word filter), a pre-made avatar, the club and the points. We do not ask for a real name, email, phone
+    number, photos or location. There are no ads, no purchases and no chat.</p>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>Bible Games Ark (Arca de Juegos Bíblicos) is a free app of educational Bible games, in Spanish, English and
+  Portuguese, developed by Rickelisoft (Lambaré, Paraguay). Contact: <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a>.</p>
+
+  <h2>2. Offline games</h2>
+  <p>In the regular games, the app stores only on the device itself: the language, the chosen club, whether the character
+  is a boy or a girl, the stars earned, the album cards, the Today’s challenge streak and the settings (appearance,
+  colors, music, sound and voice). This information is not sent to anyone and is deleted when the app is uninstalled.</p>
+
+  <h2>3. "Play online" (optional)</h2>
+  <p>For duels, challenges between friends and the weekly ranking, the app uses <b>Google Firebase</b> services
+  (Firebase Authentication and Cloud Firestore). The first time, an <b>anonymous account</b> is created: a random internal
+  identifier, with no email or password. The following is stored:</p>
+  <ul>
+    <li>the <b>player name</b>: 3 to 12 characters (letters, numbers or spaces) typed with the app’s own keyboard. A filter
+      blocks inappropriate words in Spanish, Portuguese and English, and the app recommends not using a real name or age;</li>
+    <li>the <b>avatar</b>, chosen from pre-made drawings (no photos are uploaded);</li>
+    <li>the <b>club</b> (Adventurers, Pathfinders or none);</li>
+    <li>the <b>points</b> in the weekly ranking and the results of challenges and duels;</li>
+    <li>the <b>friends list</b> and friend requests between player names;</li>
+    <li>the <b>questions and chosen answers</b> in challenges and duels, so each game’s details can be reviewed;</li>
+    <li><b>reports of inappropriate names</b> sent by a player (which name was reported and where), so they can be reviewed.</li>
+  </ul>
+  <p>Other players can see the player name, avatar and points in the ranking, in duels and in the friends list. There is
+  no chat and no way to send messages, photos or free text. Data is encrypted in transit and used only to make these games
+  work; it is not sold or shared with third parties, and it is not used for advertising.</p>
+  <p><b>Duel QR code:</b> a QR code can be scanned to join a duel. On Android, Google’s scanner is used, and the app has no
+  camera permission. In the web version, the browser asks for camera permission only while the code is being read; the
+  image is not stored or sent.</p>
+
+  <h2 id="delete-account">4. How to delete your Bible Games Ark account</h2>
+  <p>The online account of <b>Bible Games Ark (Arca de Juegos Bíblicos)</b>, developed by <b>Rickelisoft</b>, can be deleted in two ways:</p>
+  <ol>
+    <li><b>In the app:</b> open <b>Play online</b>, tap your profile (at the top, with your avatar and name), scroll to the
+      bottom and tap <b>"Delete my online profile"</b>. Tap again to confirm. It is deleted immediately.</li>
+    <li><b>By email:</b> write to <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a> with the subject
+      "Delete account" and include your player name. The account is deleted within 30 days and we reply to confirm.</li>
+  </ol>
+  <p><b>What is deleted:</b> the profile (name, avatar and club), the name reservation, the friends list and friend
+  requests. In the current week’s ranking, the name is replaced by "Player".</p>
+  <p><b>What is kept and for how long:</b> results of challenges and duels already played may still show the name to the
+  other participants. If you want them deleted too, ask by email and they are removed within 30 days. Rankings from past
+  weeks are kept as history, with no personal data. Data stored only on the phone (stars, album, club, settings) is
+  deleted when the app is uninstalled.</p>
+
+  <h2>5. Reading aloud</h2>
+  <p>To read aloud, the app uses the device’s own text-to-speech engine. It does not record audio or use the microphone.</p>
+
+  <h2>6. Google Play age signals</h2>
+  <p>Where the law requires app stores to provide the user’s age range (for example California, in the United States, and
+  Brazil), the Android app asks Google Play for that age signal when it opens, as the law requires. The app is the same
+  for all ages: the answer does not change anything in the game, is not stored and is not sent to any server.</p>
+
+  <h2>7. Ads, purchases and analytics</h2>
+  <p>The app shows no ads, has no purchases and includes no analytics or tracking tools.</p>
+
+  <h2>8. Children</h2>
+  <p>The app is designed for all ages, including children, and complies with the Google Play Families policy. The online
+  part is designed not to collect personal information from minors: player names go through a word filter, avatars are
+  pre-made and there is no chat. Parents or guardians can ask for the online data to be deleted at any time by email.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If this policy changes, the new version will be published here with its update date.</p>
+
+  <h2>10. Contact</h2>
+  <p><a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a></p>
+  </section>
+
+  <!-- ===================== PORTUGUÊS ===================== -->
+  <section id="pt" lang="pt-BR">
+  <h1>Política de Privacidade da Arca de Jogos Bíblicos (Arca de Juegos Bíblicos)</h1>
+  <p class="fecha">Última atualização: 26 de novembro de 2026</p>
+
+  <div class="caja">
+    <p><b>Resumindo:</b> os jogos funcionam sem internet e sem guardar dados fora do celular. Só se o usuário entrar em
+    <b>"Jogar online"</b> é guardado um perfil de jogo anônimo: um nome de jogador (digitado no teclado do próprio app e
+    verificado por um filtro de palavras), um avatar pronto, o clube e os pontos. Não pedimos nome verdadeiro, e-mail,
+    telefone, fotos nem localização. Não há anúncios, compras nem chat.</p>
+  </div>
+
+  <h2>1. Quem somos</h2>
+  <p>A Arca de Jogos Bíblicos (Arca de Juegos Bíblicos) é um aplicativo gratuito de jogos educativos bíblicos, em espanhol,
+  inglês e português, desenvolvido pela Rickelisoft (Lambaré, Paraguai). Contato: <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a>.</p>
+
+  <h2>2. Jogos sem conexão</h2>
+  <p>Nos jogos normais, o app guarda somente no próprio aparelho: o idioma, o clube escolhido, se o personagem é menino ou
+  menina, as estrelas conquistadas, as figurinhas do álbum, a sequência do Desafio do dia e os ajustes (aparência, cores,
+  música, som e voz). Essas informações não são enviadas a ninguém e são apagadas ao desinstalar o app.</p>
+
+  <h2>3. "Jogar online" (opcional)</h2>
+  <p>Para os duelos, desafios entre amigos e o ranking semanal, o app usa os serviços do <b>Google Firebase</b>
+  (Firebase Authentication e Cloud Firestore). Na primeira vez é criada uma <b>conta anônima</b>: um identificador interno
+  aleatório, sem e-mail nem senha. São guardados:</p>
+  <ul>
+    <li>o <b>nome de jogador</b>: de 3 a 12 caracteres (letras, números ou espaços), digitado no teclado do próprio app. Um
+      filtro bloqueia palavras impróprias em espanhol, português e inglês, e o app recomenda não usar o nome verdadeiro nem a idade;</li>
+    <li>o <b>avatar</b>, escolhido entre desenhos prontos (não são enviadas fotos);</li>
+    <li>o <b>clube</b> (Aventureiros, Desbravadores ou nenhum);</li>
+    <li>os <b>pontos</b> do ranking semanal e os resultados de desafios e duelos;</li>
+    <li>a <b>lista de amigos</b> e os pedidos de amizade entre nomes de jogador;</li>
+    <li>as <b>perguntas e respostas escolhidas</b> nos desafios e duelos, para poder ver os detalhes de cada partida;</li>
+    <li>as <b>denúncias de nomes impróprios</b> que um jogador envia (qual nome denunciou e onde), para serem revisadas.</li>
+  </ul>
+  <p>Outros jogadores podem ver o nome de jogador, o avatar e os pontos no ranking, nos duelos e na lista de amigos. Não
+  existe chat nem forma de enviar mensagens, fotos ou textos livres. Os dados trafegam criptografados e são usados apenas
+  para que esses jogos funcionem; não são vendidos nem compartilhados com terceiros, e não são usados para publicidade.</p>
+  <p><b>Código QR dos duelos:</b> para entrar num duelo é possível escanear um código QR. No Android é usado o leitor do
+  Google, sem que o app tenha permissão de câmera. Na versão web, o navegador pede permissão para usar a câmera somente
+  enquanto o código é lido; a imagem não é guardada nem enviada.</p>
+
+  <h2 id="apagar-conta">4. Como apagar a sua conta da Arca de Jogos Bíblicos</h2>
+  <p>A conta online da <b>Arca de Jogos Bíblicos (Arca de Juegos Bíblicos)</b>, desenvolvida pela <b>Rickelisoft</b>, pode ser apagada de duas formas:</p>
+  <ol>
+    <li><b>Pelo app:</b> abra <b>Jogar online</b>, toque no seu perfil (em cima, com o seu avatar e nome), desça até o final
+      e toque em <b>"Apagar meu perfil online"</b>. Toque de novo para confirmar. É apagado na hora.</li>
+    <li><b>Por e-mail:</b> escreva para <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a> com o assunto
+      "Apagar conta" e informe o seu nome de jogador. A conta é apagada em até 30 dias e respondemos para confirmar.</li>
+  </ol>
+  <p><b>O que é apagado:</b> o perfil (nome, avatar e clube), a reserva do nome, a lista de amigos e os pedidos de amizade.
+  No ranking da semana atual, o nome é substituído por "Jogador".</p>
+  <p><b>O que é mantido e por quanto tempo:</b> os resultados de desafios e duelos já jogados podem continuar mostrando o
+  nome aos outros participantes. Se quiser que também sejam apagados, peça por e-mail e eles são removidos em até 30 dias.
+  Os rankings de semanas anteriores ficam como histórico, sem nenhum dado pessoal. Os dados guardados apenas no celular
+  (estrelas, álbum, clube, ajustes) são apagados ao desinstalar o app.</p>
+
+  <h2>5. Leitura em voz alta</h2>
+  <p>Para ler em voz alta, o app usa o mecanismo de voz do próprio aparelho. Não grava áudio nem usa o microfone.</p>
+
+  <h2>6. Sinais de idade do Google Play</h2>
+  <p>Nos lugares onde a lei exige que as lojas de aplicativos informem a faixa etária do usuário (por exemplo, o Brasil e
+  a Califórnia, nos Estados Unidos), o app para Android pede esse sinal de idade ao Google Play quando é aberto, como a lei
+  determina. O app é igual para todas as idades: a resposta não muda nada no jogo, não é guardada e não é enviada a nenhum servidor.</p>
+
+  <h2>7. Publicidade, compras e análise</h2>
+  <p>O app não mostra anúncios, não tem compras e não inclui ferramentas de análise ou rastreamento.</p>
+
+  <h2>8. Crianças</h2>
+  <p>O app é pensado para todas as idades, inclusive crianças, e cumpre a política de Famílias do Google Play. A parte
+  online foi feita para não coletar informações pessoais de menores: o nome de jogador passa por um filtro de palavras,
+  os avatares são prontos e não há chat. Pais ou responsáveis podem pedir a exclusão dos dados online a qualquer momento por e-mail.</p>
+
+  <h2>9. Alterações nesta política</h2>
+  <p>Se esta política mudar, a nova versão será publicada aqui com a data de atualização.</p>
+
+  <h2>10. Contato</h2>
+  <p><a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a></p>
+  </section>
 </main>
 </body>
 </html>
