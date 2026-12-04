@@ -25,13 +25,16 @@
   <!-- ===================== ESPAÑOL ===================== -->
   <section id="es" lang="es">
   <h1>Política de privacidad de Arca de Juegos Bíblicos</h1>
-  <p class="fecha">Última actualización: 26 de noviembre de 2026</p>
+  <p class="fecha">Última actualización: 4 de diciembre de 2026</p>
 
   <div class="caja">
     <p><b>En resumen:</b> los juegos funcionan sin internet y sin guardar datos fuera del teléfono. Solo si el usuario
     entra a <b>"Jugar en línea"</b> se guarda un perfil de juego anónimo: un alias (un nombre de jugador que se escribe con
     el teclado propio de la app y pasa por un filtro), un avatar prediseñado, el club y los puntos. No se pide nombre real,
     correo, teléfono, fotos ni ubicación. No hay publicidad, ni compras, ni chat.</p>
+    <p>Además, un adulto puede conectar <b>de forma opcional</b> una <b>cuenta de Google</b> para guardar el progreso en la
+    nube y seguir jugando en otro dispositivo. En ese caso se guardan el correo de esa cuenta y el progreso del juego
+    (ver el punto 4). Nadie más ve ese correo.</p>
   </div>
 
   <h2>1. Quiénes somos</h2>
@@ -41,7 +44,8 @@
   <h2>2. Juegos sin conexión</h2>
   <p>En los juegos normales, la aplicación guarda solo en el propio dispositivo: el idioma, el club elegido, si el personaje
   es niño o niña, las estrellas obtenidas, las tarjetas del álbum, la racha del Desafío de hoy y los ajustes (apariencia,
-  colores, música, sonido y voz). Esa información no se envía a nadie y se borra al desinstalar la aplicación.</p>
+  colores, música, sonido y voz). Esa información no se envía a nadie y se borra al desinstalar la aplicación, salvo
+  que se conecte una cuenta de Google para guardar el progreso (punto 4).</p>
 
   <h2>3. "Jugar en línea" (opcional)</h2>
   <p>Para los duelos, desafíos entre amigos y el ranking semanal, la aplicación usa los servicios de
@@ -65,13 +69,32 @@
   Google, sin que la app tenga permiso de cámara. En la versión web, el navegador pide permiso para usar la cámara solo
   mientras se lee el código; la imagen no se guarda ni se envía.</p>
 
-  <h2 id="borrar-cuenta">4. Cómo borrar tu cuenta de Arca de Juegos Bíblicos</h2>
+  <h2 id="cuenta-google">4. Guardar el progreso con una cuenta de Google (opcional)</h2>
+  <p>La primera vez que se abre la app, o después en <b>Ajustes → Mi cuenta</b>, se puede elegir entre jugar
+  <b>"Solo en este dispositivo"</b> (sin cuenta, como en el punto 2) o <b>"Con una cuenta de Google"</b>. Antes de conectar
+  la cuenta, la app hace una pregunta que debe responder un adulto, porque la cuenta de Google debe ser la de un padre,
+  madre o tutor.</p>
+  <p>Si se conecta una cuenta de Google, el inicio de sesión lo hace Google (con el selector de cuentas del teléfono o la
+  ventana de Google en la versión web) y <b>Firebase Authentication</b> recibe el <b>correo electrónico</b>, el
+  <b>nombre</b> y un <b>identificador</b> de esa cuenta (Google también le pasa la foto de perfil, que la app no usa ni muestra). La app nunca ve ni guarda contraseñas. En <b>Cloud Firestore</b> se
+  guarda, junto al identificador de la cuenta, el <b>progreso del juego</b>: estrellas, tarjetas del álbum, Desafío de hoy,
+  versículos vistos, club y si el personaje es niño o niña. Los ajustes del dispositivo (voz, música, colores e idioma)
+  no se suben.</p>
+  <p>El correo y el nombre de la cuenta de Google <b>no se muestran a otros jugadores</b> y no se usan para enviar mensajes,
+  publicidad ni nada más que guardar y recuperar el progreso. Si antes ya se había creado un perfil de "Jugar en línea", ese
+  perfil queda unido a la cuenta de Google para no perderlo. En <b>Ajustes → Mi cuenta → "Salir de la cuenta"</b> se vuelve
+  a jugar solo en el dispositivo: el progreso queda en el teléfono y también en la nube, hasta que se borre.</p>
+
+  <h2 id="borrar-cuenta">5. Cómo borrar tu cuenta de Arca de Juegos Bíblicos</h2>
+  <p><b>Progreso guardado con la cuenta de Google:</b> en <b>Ajustes → Mi cuenta</b>, tocá <b>"Borrar mi progreso de la nube
+  y la cuenta"</b> y tocá otra vez para confirmar. Se borran al instante el progreso guardado en la nube y la cuenta de la
+  app (con el correo). El progreso del teléfono no se toca. También se puede pedir por correo, como se explica abajo.</p>
   <p>La cuenta en línea de <b>Arca de Juegos Bíblicos</b> (desarrollada por <b>Rickelisoft</b>) se puede borrar de dos formas:</p>
   <ol>
     <li><b>Desde la app:</b> abrí <b>Jugar en línea</b>, tocá tu perfil (arriba, con tu avatar y alias), bajá hasta el final
       y tocá <b>"Borrar mi perfil en línea"</b>. Tocá otra vez para confirmar. Se borra al instante.</li>
     <li><b>Por correo:</b> escribí a <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a> con el asunto
-      "Borrar cuenta" e indicá tu alias de juego. La cuenta se borra dentro de los 30 días siguientes y te respondemos
+      "Borrar cuenta" e indicá tu alias de juego o el correo de la cuenta de Google. La cuenta se borra dentro de los 30 días siguientes y te respondemos
       para confirmarlo.</li>
   </ol>
   <p><b>Qué se borra:</b> el perfil (alias, avatar y club), la reserva del alias, la lista de amigos y las solicitudes de
@@ -81,41 +104,46 @@
   30 días. Los rankings de semanas pasadas se conservan como historial, sin ningún dato personal.
   Los datos guardados solo en el teléfono (estrellas, álbum, club, ajustes) se borran al desinstalar la app.</p>
 
-  <h2>5. Lectura en voz alta</h2>
+  <h2>6. Lectura en voz alta</h2>
   <p>Para leer en voz alta, la aplicación usa el motor de voz del propio dispositivo. No graba audio ni usa el micrófono.</p>
 
-  <h2>6. Señales de edad de Google Play</h2>
+  <h2>7. Señales de edad de Google Play</h2>
   <p>En los lugares donde la ley exige que las tiendas de aplicaciones informen la franja de edad del usuario (por ejemplo,
   California, en Estados Unidos, y Brasil), la app de Android le pide a Google Play esa señal de edad al abrirse, como
   indica la ley. La app es igual para todas las edades: la respuesta no cambia nada del juego, no se guarda y no se envía
   a ningún servidor.</p>
 
-  <h2>7. Publicidad, compras y análisis</h2>
+  <h2>8. Publicidad, compras y análisis</h2>
   <p>La aplicación no muestra anuncios, no tiene compras y no incluye herramientas de análisis o seguimiento.</p>
 
-  <h2>8. Niños</h2>
+  <h2>9. Niños</h2>
   <p>La aplicación está pensada para todas las edades, incluidos niños, y cumple con la política de Familias de
   Google Play. La parte en línea está diseñada para no recopilar información personal de menores: el alias pasa por un
-  filtro de palabras, los avatares son prediseñados y no hay chat. Los padres o tutores pueden pedir la eliminación de
-  los datos en línea en cualquier momento por correo.</p>
+  filtro de palabras, los avatares son prediseñados y no hay chat. La cuenta de Google para guardar el progreso es
+  opcional y la conecta un adulto (padre, madre o tutor), después de responder una pregunta para adultos. Los padres o
+  tutores pueden borrar el progreso de la nube desde la app o pedir la eliminación de los datos en línea en cualquier
+  momento por correo.</p>
 
-  <h2>9. Cambios en esta política</h2>
+  <h2>10. Cambios en esta política</h2>
   <p>Si esta política cambia, se publicará aquí la nueva versión con su fecha de actualización.</p>
 
-  <h2>10. Contacto</h2>
+  <h2>11. Contacto</h2>
   <p><a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a></p>
   </section>
 
   <!-- ===================== ENGLISH ===================== -->
   <section id="en" lang="en">
   <h1>Bible Games Ark (Arca de Juegos Bíblicos) — Privacy Policy</h1>
-  <p class="fecha">Last updated: November 26, 2026</p>
+  <p class="fecha">Last updated: December 4, 2026</p>
 
   <div class="caja">
     <p><b>In short:</b> the games work without internet and without storing data outside the phone. Only if the user
     goes into <b>"Play online"</b> is an anonymous game profile stored: a player name (typed with the app’s own keyboard and
     checked by a word filter), a pre-made avatar, the club and the points. We do not ask for a real name, email, phone
     number, photos or location. There are no ads, no purchases and no chat.</p>
+    <p>An adult can also <b>optionally</b> connect a <b>Google account</b> to save progress in the cloud and keep playing
+    on another device. In that case, the email of that account and the game progress are stored (see section 4). No one
+    else sees that email.</p>
   </div>
 
   <h2>1. Who we are</h2>
@@ -125,7 +153,8 @@
   <h2>2. Offline games</h2>
   <p>In the regular games, the app stores only on the device itself: the language, the chosen club, whether the character
   is a boy or a girl, the stars earned, the album cards, the Today’s challenge streak and the settings (appearance,
-  colors, music, sound and voice). This information is not sent to anyone and is deleted when the app is uninstalled.</p>
+  colors, music, sound and voice). This information is not sent to anyone and is deleted when the app is uninstalled,
+  unless a Google account is connected to save progress (section 4).</p>
 
   <h2>3. "Play online" (optional)</h2>
   <p>For duels, challenges between friends and the weekly ranking, the app uses <b>Google Firebase</b> services
@@ -148,13 +177,30 @@
   camera permission. In the web version, the browser asks for camera permission only while the code is being read; the
   image is not stored or sent.</p>
 
-  <h2 id="delete-account">4. How to delete your Bible Games Ark account</h2>
+  <h2 id="google-account">4. Saving progress with a Google account (optional)</h2>
+  <p>The first time the app is opened, or later in <b>Settings → My account</b>, you can choose to play <b>"Only on this
+  device"</b> (no account, as in section 2) or <b>"With a Google account"</b>. Before connecting the account, the app asks
+  a question that must be answered by an adult, because the Google account must belong to a parent or guardian.</p>
+  <p>If a Google account is connected, Google handles the sign-in (with the phone’s account picker or Google’s window in
+  the web version) and <b>Firebase Authentication</b> receives that account’s <b>email address</b>, <b>name</b> and an
+  <b>identifier</b> (Google also passes the profile photo, which the app does not use or show). The app never sees or stores passwords. <b>Cloud Firestore</b> stores the <b>game progress</b>
+  together with the account identifier: stars, album cards, Today’s challenge, verses seen, club and whether the character
+  is a boy or a girl. Device settings (voice, music, colors and language) are not uploaded.</p>
+  <p>The Google account’s email and name are <b>not shown to other players</b> and are not used to send messages, for
+  advertising, or for anything other than saving and restoring progress. If a "Play online" profile had already been
+  created, it is linked to the Google account so it is not lost. In <b>Settings → My account → "Sign out"</b> you go back to
+  playing only on the device: progress stays on the phone and also in the cloud until it is deleted.</p>
+
+  <h2 id="delete-account">5. How to delete your Bible Games Ark account</h2>
+  <p><b>Progress saved with a Google account:</b> in <b>Settings → My account</b>, tap <b>"Delete my cloud progress and
+  account"</b> and tap again to confirm. The progress saved in the cloud and the app account (with the email) are deleted
+  immediately. Progress on the phone is not touched. You can also ask by email, as explained below.</p>
   <p>The online account of <b>Bible Games Ark (Arca de Juegos Bíblicos)</b>, developed by <b>Rickelisoft</b>, can be deleted in two ways:</p>
   <ol>
     <li><b>In the app:</b> open <b>Play online</b>, tap your profile (at the top, with your avatar and name), scroll to the
       bottom and tap <b>"Delete my online profile"</b>. Tap again to confirm. It is deleted immediately.</li>
     <li><b>By email:</b> write to <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a> with the subject
-      "Delete account" and include your player name. The account is deleted within 30 days and we reply to confirm.</li>
+      "Delete account" and include your player name or the Google account email. The account is deleted within 30 days and we reply to confirm.</li>
   </ol>
   <p><b>What is deleted:</b> the profile (name, avatar and club), the name reservation, the friends list and friend
   requests. In the current week’s ranking, the name is replaced by "Player".</p>
@@ -163,39 +209,44 @@
   weeks are kept as history, with no personal data. Data stored only on the phone (stars, album, club, settings) is
   deleted when the app is uninstalled.</p>
 
-  <h2>5. Reading aloud</h2>
+  <h2>6. Reading aloud</h2>
   <p>To read aloud, the app uses the device’s own text-to-speech engine. It does not record audio or use the microphone.</p>
 
-  <h2>6. Google Play age signals</h2>
+  <h2>7. Google Play age signals</h2>
   <p>Where the law requires app stores to provide the user’s age range (for example California, in the United States, and
   Brazil), the Android app asks Google Play for that age signal when it opens, as the law requires. The app is the same
   for all ages: the answer does not change anything in the game, is not stored and is not sent to any server.</p>
 
-  <h2>7. Ads, purchases and analytics</h2>
+  <h2>8. Ads, purchases and analytics</h2>
   <p>The app shows no ads, has no purchases and includes no analytics or tracking tools.</p>
 
-  <h2>8. Children</h2>
+  <h2>9. Children</h2>
   <p>The app is designed for all ages, including children, and complies with the Google Play Families policy. The online
   part is designed not to collect personal information from minors: player names go through a word filter, avatars are
-  pre-made and there is no chat. Parents or guardians can ask for the online data to be deleted at any time by email.</p>
+  pre-made and there is no chat. The Google account for saving progress is optional and is connected by an adult (parent
+  or guardian) after answering a question for adults. Parents or guardians can delete the cloud progress in the app or ask
+  for the online data to be deleted at any time by email.</p>
 
-  <h2>9. Changes to this policy</h2>
+  <h2>10. Changes to this policy</h2>
   <p>If this policy changes, the new version will be published here with its update date.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p><a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a></p>
   </section>
 
   <!-- ===================== PORTUGUÊS ===================== -->
   <section id="pt" lang="pt-BR">
   <h1>Política de Privacidade da Arca de Jogos Bíblicos (Arca de Juegos Bíblicos)</h1>
-  <p class="fecha">Última atualização: 26 de novembro de 2026</p>
+  <p class="fecha">Última atualização: 4 de dezembro de 2026</p>
 
   <div class="caja">
     <p><b>Resumindo:</b> os jogos funcionam sem internet e sem guardar dados fora do celular. Só se o usuário entrar em
     <b>"Jogar online"</b> é guardado um perfil de jogo anônimo: um nome de jogador (digitado no teclado do próprio app e
     verificado por um filtro de palavras), um avatar pronto, o clube e os pontos. Não pedimos nome verdadeiro, e-mail,
     telefone, fotos nem localização. Não há anúncios, compras nem chat.</p>
+    <p>Além disso, um adulto pode conectar <b>de forma opcional</b> uma <b>conta do Google</b> para salvar o progresso na
+    nuvem e continuar jogando em outro aparelho. Nesse caso, são guardados o e-mail dessa conta e o progresso do jogo
+    (veja o item 4). Ninguém mais vê esse e-mail.</p>
   </div>
 
   <h2>1. Quem somos</h2>
@@ -205,7 +256,8 @@
   <h2>2. Jogos sem conexão</h2>
   <p>Nos jogos normais, o app guarda somente no próprio aparelho: o idioma, o clube escolhido, se o personagem é menino ou
   menina, as estrelas conquistadas, as figurinhas do álbum, a sequência do Desafio do dia e os ajustes (aparência, cores,
-  música, som e voz). Essas informações não são enviadas a ninguém e são apagadas ao desinstalar o app.</p>
+  música, som e voz). Essas informações não são enviadas a ninguém e são apagadas ao desinstalar o app, a menos que
+  uma conta do Google seja conectada para salvar o progresso (item 4).</p>
 
   <h2>3. "Jogar online" (opcional)</h2>
   <p>Para os duelos, desafios entre amigos e o ranking semanal, o app usa os serviços do <b>Google Firebase</b>
@@ -228,13 +280,31 @@
   Google, sem que o app tenha permissão de câmera. Na versão web, o navegador pede permissão para usar a câmera somente
   enquanto o código é lido; a imagem não é guardada nem enviada.</p>
 
-  <h2 id="apagar-conta">4. Como apagar a sua conta da Arca de Jogos Bíblicos</h2>
+  <h2 id="conta-google">4. Salvar o progresso com uma conta do Google (opcional)</h2>
+  <p>Na primeira vez que o app é aberto, ou depois em <b>Ajustes → Minha conta</b>, é possível escolher entre jogar
+  <b>"Só neste dispositivo"</b> (sem conta, como no item 2) ou <b>"Com uma conta do Google"</b>. Antes de conectar a conta,
+  o app faz uma pergunta que deve ser respondida por um adulto, porque a conta do Google deve ser de um pai, mãe ou
+  responsável.</p>
+  <p>Se uma conta do Google for conectada, o login é feito pelo Google (com o seletor de contas do celular ou a janela do
+  Google na versão web) e o <b>Firebase Authentication</b> recebe o <b>e-mail</b>, o <b>nome</b> e um
+  <b>identificador</b> dessa conta (o Google também envia a foto de perfil, que o app não usa nem mostra). O app nunca vê nem guarda senhas. No <b>Cloud Firestore</b> é guardado, junto com o
+  identificador da conta, o <b>progresso do jogo</b>: estrelas, figurinhas do álbum, Desafio do dia, versículos vistos,
+  clube e se o personagem é menino ou menina. Os ajustes do aparelho (voz, música, cores e idioma) não são enviados.</p>
+  <p>O e-mail e o nome da conta do Google <b>não são mostrados a outros jogadores</b> e não são usados para enviar
+  mensagens, para publicidade nem para nada além de salvar e recuperar o progresso. Se já existia um perfil de "Jogar
+  online", esse perfil fica ligado à conta do Google para não se perder. Em <b>Ajustes → Minha conta → "Sair da conta"</b>
+  volta-se a jogar só no aparelho: o progresso continua no celular e também na nuvem, até ser apagado.</p>
+
+  <h2 id="apagar-conta">5. Como apagar a sua conta da Arca de Jogos Bíblicos</h2>
+  <p><b>Progresso salvo com a conta do Google:</b> em <b>Ajustes → Minha conta</b>, toque em <b>"Apagar meu progresso da
+  nuvem e a conta"</b> e toque de novo para confirmar. O progresso salvo na nuvem e a conta do app (com o e-mail) são
+  apagados na hora. O progresso do celular não é alterado. Também é possível pedir por e-mail, como explicado abaixo.</p>
   <p>A conta online da <b>Arca de Jogos Bíblicos (Arca de Juegos Bíblicos)</b>, desenvolvida pela <b>Rickelisoft</b>, pode ser apagada de duas formas:</p>
   <ol>
     <li><b>Pelo app:</b> abra <b>Jogar online</b>, toque no seu perfil (em cima, com o seu avatar e nome), desça até o final
       e toque em <b>"Apagar meu perfil online"</b>. Toque de novo para confirmar. É apagado na hora.</li>
     <li><b>Por e-mail:</b> escreva para <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a> com o assunto
-      "Apagar conta" e informe o seu nome de jogador. A conta é apagada em até 30 dias e respondemos para confirmar.</li>
+      "Apagar conta" e informe o seu nome de jogador ou o e-mail da conta do Google. A conta é apagada em até 30 dias e respondemos para confirmar.</li>
   </ol>
   <p><b>O que é apagado:</b> o perfil (nome, avatar e clube), a reserva do nome, a lista de amigos e os pedidos de amizade.
   No ranking da semana atual, o nome é substituído por "Jogador".</p>
@@ -243,26 +313,28 @@
   Os rankings de semanas anteriores ficam como histórico, sem nenhum dado pessoal. Os dados guardados apenas no celular
   (estrelas, álbum, clube, ajustes) são apagados ao desinstalar o app.</p>
 
-  <h2>5. Leitura em voz alta</h2>
+  <h2>6. Leitura em voz alta</h2>
   <p>Para ler em voz alta, o app usa o mecanismo de voz do próprio aparelho. Não grava áudio nem usa o microfone.</p>
 
-  <h2>6. Sinais de idade do Google Play</h2>
+  <h2>7. Sinais de idade do Google Play</h2>
   <p>Nos lugares onde a lei exige que as lojas de aplicativos informem a faixa etária do usuário (por exemplo, o Brasil e
   a Califórnia, nos Estados Unidos), o app para Android pede esse sinal de idade ao Google Play quando é aberto, como a lei
   determina. O app é igual para todas as idades: a resposta não muda nada no jogo, não é guardada e não é enviada a nenhum servidor.</p>
 
-  <h2>7. Publicidade, compras e análise</h2>
+  <h2>8. Publicidade, compras e análise</h2>
   <p>O app não mostra anúncios, não tem compras e não inclui ferramentas de análise ou rastreamento.</p>
 
-  <h2>8. Crianças</h2>
+  <h2>9. Crianças</h2>
   <p>O app é pensado para todas as idades, inclusive crianças, e cumpre a política de Famílias do Google Play. A parte
   online foi feita para não coletar informações pessoais de menores: o nome de jogador passa por um filtro de palavras,
-  os avatares são prontos e não há chat. Pais ou responsáveis podem pedir a exclusão dos dados online a qualquer momento por e-mail.</p>
+  os avatares são prontos e não há chat. A conta do Google para salvar o progresso é opcional e é conectada por um adulto
+  (pai, mãe ou responsável), depois de responder a uma pergunta para adultos. Pais ou responsáveis podem apagar o progresso
+  da nuvem pelo app ou pedir a exclusão dos dados online a qualquer momento por e-mail.</p>
 
-  <h2>9. Alterações nesta política</h2>
+  <h2>10. Alterações nesta política</h2>
   <p>Se esta política mudar, a nova versão será publicada aqui com a data de atualização.</p>
 
-  <h2>10. Contato</h2>
+  <h2>11. Contato</h2>
   <p><a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a></p>
   </section>
 </main>
